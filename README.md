@@ -37,6 +37,16 @@ Examples and table were created with:
 * Rename files to replace the datetime with "examples"
 * Create Table Rows: `ls images/posters/*.png | awk -F"-" '{ print "| " $2 " | [<img src=\"" $0 "\" width="300">](" $0 ") |"; }'`
 
+## Custom Themes
+
+Additional themes are available from [maptoposter-themes](https://github.com/weisnobody/maptoposter-themes) which has been collected by another user.
+
+* The themes from there can be added via `go run . themes add <path to maptoposter-themes>/themes>`
+    * `go run . themes add ~/Projects/maptoposter-themes/themes`
+* Can also be used by using `--themes-dir <path to maptoposter-themes>/themes>` for commands that use themes
+    * `go run . themes export --themes-dir ~/Projects/maptoposter-themes/themes volcanic_ash`
+    * If you've added the themes using the `themes add` command: go run . themes export volcanic_ash` is enough
+* Note that some of the themes in that repo have extended versions (custom fields) from a couple of the default themes.
 
 ## Build
 
