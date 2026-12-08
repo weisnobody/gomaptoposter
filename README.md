@@ -37,7 +37,7 @@ Examples and table were created with:
 * Rename files to replace the datetime with "examples"
 * Create Table Rows: `ls images/posters/*.png | awk -F"-" '{ print "| " $2 " | [<img src=\"" $0 "\" width="300">](" $0 ") |"; }'`
 
-## Custom Themes
+### Custom Themes
 
 Additional themes are available from [maptoposter-themes](https://github.com/weisnobody/maptoposter-themes) which has been collected by another user.
 
